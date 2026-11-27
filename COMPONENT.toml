@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-craft-art"
+version = "0.1.0"
+category = "craft"
+description = "Craft digital painting and illustration studio for SigmaOS"
