@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-art-maintenance
-description: Maintain SigmaOS-craft-art (system): Craft digital painting and illustration studio for SigmaOS
+description: "Maintain SigmaOS-craft-art (system): Craft digital painting and illustration studio for SigmaOS"
 ---
 
 # SigmaOS-craft-art Maintenance & Parity Skill
