@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-craft-art"
 version = "0.1.0"
-category = "craft"
+category = "Office"
 description = "Craft digital painting and illustration studio for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
