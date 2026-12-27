@@ -1,7 +1,7 @@
 # SigmaOS-craft-art
 
 - **Description:** Craft digital painting and illustration studio for SigmaOS
-- **Language:** Rust · **Maturity:** Consolidated
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~172 non-empty LOC
 - **Tests:** inline/unit tests detected
 
